@@ -1,0 +1,9 @@
+# ─── Apariencia y Gaps ───
+gaps inner 10
+gaps outer 10 
+default_border pixel 4
+default_floating_border pixel 4
+seat seat0 xcursor_theme Bibata-Modern-Classic 22
+
+# ─── Colores ───
+include ~/.config/sway/colors.conf

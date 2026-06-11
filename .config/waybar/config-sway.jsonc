@@ -1,0 +1,122 @@
+{
+  "layer": "top",
+  "position": "top",
+  "margin-top": 8,
+  "margin-bottom": -10,
+  "margin-left": 20,
+  "margin-right": 20,
+  "spacing": 10,
+  "reload_style_on_change": true,
+
+  "modules-left": [
+    "sway/workspaces",
+    "sway/window"
+  ],
+  "modules-center": [
+    "mpris"
+  ],
+  "modules-right": [
+    "tray",
+    "pulseaudio",
+    "backlight",
+    "network",
+    "bluetooth",
+    "battery",
+    "group/clock-group"
+  ],
+
+  "group/clock-group": {
+    "orientation": "horizontal",
+    "modules": [
+      "clock",
+      "clock#date"
+    ]
+  },
+
+  "sway/workspaces": {
+    "disable-scroll": true,
+    "all-outputs": true,
+    "format": "{name}"
+  },
+
+  "sway/window": {
+    "format": "{title}",
+    "max-length": 30,
+    "rewrite": {
+      "": "Desktop"
+    }
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "format-alt": "{:%A, %B %d, %Y (%R)}",
+    "tooltip-format": "<tt><small>{calendar}</small></tt>",
+    "locale": "es_GT.UTF-8"
+  },
+
+  "clock#date": {
+    "format": "{:%a %d de %b}",
+    "tooltip": false,
+    "locale": "es_GT.UTF-8"
+  },
+
+  "mpris": {
+    "format": "{status_icon} {title}",
+    "format-paused": " {status_icon} <i>{title}</i>",
+    "max-length": 25,
+    "status-icons": {
+      "playing": "",
+      "paused": ""
+    }
+  },
+
+  "pulseaudio": {
+    "format": "{icon}  {volume}%",
+    "format-muted": "",
+    "format-icons": {
+      "default": ["", "", ""]
+    },
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-click-right": "pavucontrol"
+  },
+
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "{icon} {percent}%",
+    "format-icons": ["", ""],
+    "on-scroll-up": "brightnessctl set 5%+",
+    "on-scroll-down": "brightnessctl set 5%-",
+  },
+
+  "network": {
+    "format-wifi": "",
+    "format-ethernet": "",
+    "format-disconnected": "󰤮",
+    "tooltip-format": "{essid}",
+    "on-click": "bash ~/.config/rofi/scripts/wifi.sh"
+  },
+
+  "bluetooth": {
+    "format": "󰂯",
+    "format-disabled": "󰂲",
+    "format-off": "󰂳",
+    "format-on": "󰂯",
+    "format-connected": "󰂱 {num_connections}",
+    "on-click": "bash ~/.config/rofi/scripts/bluetooth.sh"
+  },
+
+  "battery": {
+    "states": {
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "{icon} {capacity}%",
+    "format-charging": " {capacity}%",
+    "format-icons": ["", "", "", "", ""]
+  },
+
+  "tray": {
+    "icon-size": 16,
+    "spacing": 8
+  }
+}

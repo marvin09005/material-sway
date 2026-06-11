@@ -1,0 +1,57 @@
+# ─── Atajos de Teclado y Sesión ───
+bindsym $mod+r reload
+bindsym $mod+Shift+Escape exec swaymsg exit
+bindsym $mod+l exec hyprlock
+bindsym $mod+space exec rofi -show drun
+bindsym $mod+x exec ~/.config/rofi/scripts/powermenu.sh
+bindsym $mod+Return exec kitty
+bindsym $mod+v exec ~/.config/sway/scripts/clipboard.sh
+bindsym $mod+w exec ~/.config/rofi/scripts/wallpaper-select.sh
+bindsym $mod+n exec thunar
+bindsym $mod+b exec firefox
+bindsym $mod+F1 exec ~/.config/rofi/scripts/keybindings.sh
+
+# ─── Control de Ventanas ───
+bindsym $mod+q kill
+bindsym $mod+Left focus left
+bindsym $mod+Right focus right
+bindsym $mod+Up focus up
+bindsym $mod+Down focus down
+
+bindsym $mod+Shift+Left move left
+bindsym $mod+Shift+Down move down
+bindsym $mod+Shift+Up move up
+bindsym $mod+Shift+Right move right
+
+bindsym $mod+f fullscreen toggle
+bindsym $mod+Shift+f floating toggle
+bindsym $mod+comma exec rofimoji --hidden-descriptions --use-icons --action copy --selector-args="-no-config -theme $HOME/.config/rofi/themes/emoji.rasi"
+
+# ─── Modo Redimensionar ───
+mode "resize" {
+    bindsym Left resize shrink width 10 px
+    bindsym Down resize grow height 10 px
+    bindsym Up resize shrink height 10 px
+    bindsym Right resize grow width 10 px
+
+    # Alternativas con hjkl
+    bindsym h resize shrink width 10 px
+    bindsym j resize grow height 10 px
+    bindsym k resize shrink height 10 px
+    bindsym l resize grow width 10 px
+
+    # Volver al modo normal
+    bindsym Return mode "default"
+    bindsym Escape mode "default"
+}
+bindsym $mod+s mode "resize"
+
+# ─── Layout y Modificadores ───
+floating_modifier $mod normal
+bindsym $mod+Mod1+h splith
+bindsym $mod+Mod1+v splitv
+bindsym $mod+Mod1+space layout toggle split
+
+# Scratchpad
+bindsym $mod+grave scratchpad show
+bindsym $mod+Shift+grave move scratchpad

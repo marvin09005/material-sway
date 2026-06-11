@@ -1,0 +1,86 @@
+@import "matugen-colors.rasi"
+
+window {
+    background-color: @bg;
+    border-radius: 0;
+    border:           2px;
+    border-color:     @win-border;
+    width:            450px;
+    padding:          20px;
+    location:         center;
+    anchor:           center;
+}
+
+mainbox {
+    background-color: transparent;
+    spacing:          24px;
+    children:         [inputbar, listview];
+}
+
+inputbar {
+    background-color: @bg-alt;
+    border-radius: 0;
+    padding:          10px 16px;
+    spacing:          10px;
+    children:         [prompt, entry];
+}
+
+prompt {
+    background-color: transparent;
+    text-color:       @accent;
+    font:             "JetBrainsMono Nerd Font Bold 14";
+}
+
+entry {
+    background-color:  transparent;
+    text-color:        #FFFFFF;
+    placeholder-color: @fg-dim;
+    placeholder:       "Search...";
+    cursor:            text;
+    font:              "JetBrainsMono Nerd Font 13";
+}
+
+listview {
+    background-color: transparent;
+    columns:          1;
+    lines:            6;
+    spacing:          2px;
+    scrollbar:        false;
+    fixed-height:     true;
+    margin:           0px 20px;
+}
+
+element {
+    background-color: transparent;
+    border-radius: 0;
+    padding:          6px 10px;
+    spacing:          10px;
+    children:         [element-icon, element-text];
+}
+
+element normal normal {
+    background-color: transparent;
+    text-color:       #EEEEEE;
+}
+
+element alternate normal {
+    background-color: transparent;
+    text-color:       #EEEEEE;
+}
+
+element selected normal {
+    background-color: @accent;
+    text-color:       @accent-fg;
+}
+
+element-icon {
+    background-color: transparent;
+    size:             32px;
+}
+
+element-text {
+    background-color: transparent;
+    text-color:       inherit;
+    vertical-align:   0.5;
+    font:             "JetBrainsMono Nerd Font Medium 13";
+}

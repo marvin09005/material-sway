@@ -1,0 +1,41 @@
+window {
+    background-color: rgba(27, 34, 21, 0.85);
+    border: 4px solid #b6ff81;
+    border-radius: 0;
+}
+
+#container {
+    padding: 10px;
+}
+
+/* Selectores para la barra de progreso (GTK4) */
+progressbar trough {
+    background-color: rgba(49, 54, 54, 0.5);
+    min-height: 12px;
+}
+
+progressbar progress {
+    background-color: #b6ff81;
+    min-height: 12px;
+}
+
+/* Compatibilidad con versiones que usan #osd-value */
+#osd-value {
+    background-color: #b6ff81;
+}
+
+#icon,
+#osd-icon,
+image {
+    -gtk-icon-size: 64px;
+    color: #b6ff81 !important;
+    -gtk-icon-palette: success #b6ff81, warning #b6ff81, error #b6ff81;
+    opacity: 1 !important;
+}
+
+#label {
+    font-size: 18pt;
+    font-weight: bold;
+    color: #dde5d1;
+    margin-top: 10px;
+}

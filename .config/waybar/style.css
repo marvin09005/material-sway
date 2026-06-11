@@ -1,0 +1,306 @@
+@import "colors.css";
+
+/* Global Reset - Clean, Crisp, & High Contrast */
+* {
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free";
+    font-size: 14px;
+    font-weight: bold;
+    text-shadow: none;
+    /* Keep text perfectly crisp */
+}
+
+/* Make the main bar background transparent to allow floating pills */
+window#waybar {
+    background-color: transparent;
+}
+
+/* ─── LEFT & RIGHT CONTAINER PANELS (Cyan Theme with Vibrant Gradient - Square Corners) ─── */
+.modules-left,
+.modules-right {
+    background: linear-gradient(135deg, rgba(16, 20, 21, 0.72), rgba(47, 75, 80, 0.6));
+    border: 3.5px solid @primary;
+    border-radius: 0px;
+    /* Sharp corners */
+    padding: 2px 14px;
+    margin: 6px 8px;
+    box-shadow: none;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Left & Right Hover States - Glow Accent Shift */
+.modules-left:hover,
+.modules-right:hover {
+    border-color: @primary_container;
+    background: linear-gradient(135deg, rgba(16, 20, 21, 0.72), rgba(107, 187, 199, 0.35));
+}
+
+.modules-left {
+    font-family: VictorMono Nerd Font;
+    font-style: italic;
+}
+
+/* ─── CENTER PLAYER PANEL (Purple Theme - Rounded Pill & Almost Solid Background) ─── */
+#mpris {
+    background-color: rgba(20, 15, 25, 0.95);
+    /* Almost solid dark purple-tinted background */
+    border: 3.5px solid @tertiary;
+    border-radius: 20px;
+    /* Pill shape */
+    padding: 2px 18px;
+    margin: 6px 8px;
+    box-shadow: none;
+    color: @text_bright;
+    font-weight: bold;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Center Hover State - Glow Accent Shift */
+#mpris:hover {
+    border-color: @tertiary_fixed;
+    color: #ffffff;
+    background-color: rgba(30, 20, 40, 0.97);
+    /* Slightly brighter, almost solid hover background */
+}
+
+/* Hide center when empty */
+.modules-center {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    box-shadow: none;
+}
+
+/* ─── WORKSPACES ─── */
+#tags,
+#workspaces {
+    background-color: transparent;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+}
+
+.modules-left {
+    margin-left: 0px;
+}
+
+.modules-right {
+    margin-right: 0px;
+}
+
+/* Workspace Buttons (Flat Cartridges) */
+#tags button,
+#workspaces button {
+    padding: 0px 12px;
+    color: @primary;
+    /* Vibrant cyan color by default so they are highly visible and match the container */
+    margin: 3px 3px;
+    border-radius: 0px;
+    border: 1.5px solid transparent;
+    font-weight: 800;
+    /* Bolder font for visibility */
+    transition: all 0.2s ease;
+}
+
+#tags button:hover,
+#workspaces button:hover {
+    border-color: @primary;
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+/* Occupied & Visible state styles (lower specificity than focused/active) */
+#tags button.occupied,
+#workspaces button.visible {
+    color: #ffffff;
+    /* Occupied / visible workspaces in pure white for high contrast */
+}
+
+/* Urgent workspace style */
+#tags button.urgent,
+#workspaces button.urgent {
+    background-color: @error;
+    color: @on_error;
+    border: 1.5px solid @on_error;
+}
+
+/* Focused / Active Workspace (Explicit background-color and high contrast dark teal text on bright cyan) */
+#tags button.focused,
+#workspaces button.focused,
+#workspaces button.active {
+    background-color: @primary;
+    color: #001f24;
+    /* Solid very dark cyan/black text for maximum readability on bright cyan */
+    font-weight: 900;
+    border: 1.5px solid #001f24;
+}
+
+#tags button.focused:hover,
+#workspaces button.focused:hover,
+#workspaces button.active:hover {
+    background-color: @primary_container;
+    color: #001f24;
+}
+
+#window,
+#window label {
+    font-family: "VictorMono Nerd Font", "VictorMono NF", sans-serif;
+    color: @text_muted;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 15px;
+    text-shadow: 0 0 1px @text_muted;
+    background-color: transparent;
+    border: none;
+    padding-left: 10px;
+}
+
+/* ─── RIGHT GROUP ITEMS ─── */
+#tray,
+#pulseaudio,
+#backlight,
+#network,
+#bluetooth,
+#battery {
+    padding: 0 10px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Vibrant Individual Component Coloring */
+#tray {
+    color: @text_bright;
+}
+
+#pulseaudio {
+    color: @primary;
+}
+
+#pulseaudio:hover {
+    color: #ffffff;
+}
+
+#backlight {
+    color: @tertiary;
+}
+
+#backlight:hover {
+    color: #ffffff;
+}
+
+#network {
+    color: @primary;
+}
+
+#network:hover {
+    color: #ffffff;
+}
+
+#bluetooth {
+    color: @secondary;
+}
+
+#bluetooth:hover {
+    color: #ffffff;
+}
+
+#battery {
+    color: @primary;
+}
+
+#battery:hover {
+    color: #ffffff;
+}
+
+#battery.charging,
+#battery.plugged {
+    color: @primary;
+}
+
+#battery.critical:not(.charging) {
+    color: @error;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+/* ─── FANCY STANDOUT CLOCK MODULE (TIME) ─── */
+#clock-group #clock:not(.date) {
+    background-color: rgba(226, 189, 251, 0.15);
+    /* Soft translucent purple block */
+    color: @tertiary;
+    /* Bright Matugen purple */
+    border: 1.5px solid @tertiary;
+    /* Thin purple border frame */
+    border-radius: 0px;
+    padding: 0 12px;
+    margin: 2px 2px 2px 8px;
+    /* Sits cleanly inside right panel */
+    font-family: "BlexMono Nerd Font", "JetBrainsMono Nerd Font", monospace;
+    font-size: 16px;
+    /* Larger digital numbers */
+    font-weight: 900;
+    /* Extra thick weight */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#clock-group:hover #clock:not(.date) {
+    background-color: rgba(226, 189, 251, 0.28);
+    color: #ffffff;
+    border-color: @tertiary_fixed;
+}
+
+/* ─── SLIDE-OUT DATE MODULE (Hidden by default, expands on hover) ─── */
+#clock-group #clock.date {
+    background-color: transparent;
+    color: transparent;
+    border: 1.5px solid transparent;
+    border-radius: 0px;
+    font-family: "BlexMono Nerd Font", "JetBrainsMono Nerd Font", monospace;
+    font-size: 0px;
+    /* Zero font size collapses width naturally */
+    font-weight: 800;
+    opacity: 0;
+    /* Fully transparent */
+    padding: 0px;
+    margin: 2px 0px;
+    transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Active Hover State - Expand and show date next to clock */
+#clock-group:hover #clock.date {
+    background-color: rgba(226, 189, 251, 0.15);
+    color: @tertiary;
+    border: 1.5px solid @tertiary;
+    font-size: 14px;
+    /* Normal font size */
+    opacity: 1;
+    /* Fade in */
+    padding: 0 12px;
+    margin: 2px 2px 2px 4px;
+    /* Sits next to the clock */
+}
+
+@keyframes blink {
+    to {
+        background-color: @error;
+        color: @on_error;
+    }
+}
+
+/* Tooltips */
+tooltip {
+    background-color: @surface_container;
+    border: 3.5px solid @primary;
+    border-radius: 0px;
+    box-shadow: none;
+}
+
+tooltip label {
+    color: @on_surface;
+    padding: 8px;
+}

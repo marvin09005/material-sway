@@ -1,0 +1,35 @@
+# ─── Archivos de Configuración Local y Sensible ───
+# Zsh / Bash / Git locales
+.zshrc.local
+.bashrc.local
+.gitconfig.local
+*.local
+*.secret
+*.secrets
+*.env
+.env*
+credentials*
+secrets*
+*passwd*
+*password*
+
+# ─── Carpetas del Sistema y Cache de Herramientas ───
+.cache/
+.cargo/
+.gemini/
+.gnupg/
+.mozilla/
+.npm/
+.spotiflac/
+.ssh/
+.var/
+zcompdump*
+.zcompdump*
+
+# ─── Archivos Temporales de Editores y del Sistema ───
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,17 @@
+* {
+    /* Theme specific variables with transparency */
+    bg:          rgba({{colors.surface.dark.red}}, {{colors.surface.dark.green}}, {{colors.surface.dark.blue}}, 0.7);
+    bg-alt:      rgba({{colors.surface_container_high.dark.red}}, {{colors.surface_container_high.dark.green}}, {{colors.surface_container_high.dark.blue}}, 0.5);
+    fg:          {{colors.on_surface.dark.hex}};
+    fg-dim:      {{colors.on_surface_variant.dark.hex}};
+    accent:      {{colors.primary.dark.hex}};
+    accent-fg:   {{colors.on_primary.dark.hex}};
+    urgent:      {{colors.error.dark.hex}};
+    win-border:  {{colors.primary.default.hex}}; /* Brightest primary for borders */
+
+    /* General Matugen variables */
+    primary: {{colors.primary.default.hex}};
+    on-primary: {{colors.on_primary.default.hex}};
+    surface: {{colors.surface.default.hex}};
+    on-surface: {{colors.on_surface.default.hex}};
+}

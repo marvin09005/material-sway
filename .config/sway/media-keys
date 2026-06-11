@@ -1,0 +1,17 @@
+# ─── Teclas Multimedia y Hardware ───
+bindsym XF86AudioRaiseVolume exec swayosd-client --output-volume raise
+bindsym XF86AudioLowerVolume exec swayosd-client --output-volume lower
+bindsym XF86AudioMute exec swayosd-client --output-volume mute-toggle
+bindsym XF86AudioMicMute exec swayosd-client --input-volume mute-toggle
+bindsym XF86MonBrightnessUp exec swayosd-client --brightness raise
+bindsym XF86MonBrightnessDown exec swayosd-client --brightness lower
+bindsym XF86AudioPlay exec playerctl play-pause
+bindsym XF86AudioNext exec playerctl next
+bindsym XF86AudioPrev exec playerctl previous
+
+# Teclas de bloqueo (Caps/Num Lock osd)
+bindsym --release Caps_Lock exec swayosd-client --caps-lock
+bindsym --release Num_Lock exec swayosd-client --num-lock
+
+bindsym Print exec ~/.config/rofi/scripts/screenshot.sh fullscreen
+bindsym Shift+Print exec ~/.config/rofi/scripts/screenshot.sh

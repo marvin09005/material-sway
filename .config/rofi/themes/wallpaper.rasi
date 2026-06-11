@@ -1,0 +1,59 @@
+@import "matugen-colors.rasi"
+
+window {
+    background-color: @bg;
+    border-radius: 0;
+    border:           4px;
+    border-color:     @win-border;
+    width:            1400px; /* Slightly wider to ensure all 5 elements fit */
+    location:         center;
+    anchor:           center;
+    padding:          30px;
+}
+
+mainbox {
+    background-color: transparent;
+    children:         [listview];
+}
+
+listview {
+    background-color: transparent;
+    columns:          5; /* 5 fixed columns */
+    lines:            1; /* 1 single row */
+    spacing:          20px;
+    scrollbar:        false;
+    fixed-height:     true;
+    fixed-columns:    true;
+    cycle:            true;
+    dynamic:          false;
+}
+
+element {
+    background-color: transparent;
+    border-radius: 0;
+    padding:          0px;
+    width:            250px;
+    height:           250px;
+}
+
+element normal normal {
+    background-color: transparent;
+}
+
+element selected normal {
+    background-color: @accent;
+    border:           4px;
+    border-color:     @accent-fg;
+}
+
+element-icon {
+    background-color: transparent;
+    size:             250px;
+    horizontal-align: 0.5;
+    vertical-align:   0.5;
+    cursor:           pointer;
+}
+
+element-text {
+    enabled: false;
+}

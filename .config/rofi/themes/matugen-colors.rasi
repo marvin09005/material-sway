@@ -1,0 +1,17 @@
+* {
+    /* Theme specific variables with transparency */
+    bg:          rgba(15, 21, 9, 0.7);
+    bg-alt:      rgba(37, 44, 31, 0.5);
+    fg:          #dde5d1;
+    fg-dim:      #becbaf;
+    accent:      #b6ff81;
+    accent-fg:   #173800;
+    urgent:      #ffb4ab;
+    win-border:  #b6ff81; /* Brightest primary for borders */
+
+    /* General Matugen variables */
+    primary: #b6ff81;
+    on-primary: #173800;
+    surface: #0f1509;
+    on-surface: #dde5d1;
+}

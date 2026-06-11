@@ -1,0 +1,12 @@
+// ── Shared colour tokens ─────────────────────────────────────────────────────
+@import "matugen-colors.rasi"
+
+* {
+    /* Use variables from matugen-colors.rasi */
+    background-color: transparent;
+    text-color:       @fg;
+    border:           0px;
+    margin:           0px;
+    padding:          0px;
+    spacing:          0px;
+}

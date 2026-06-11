@@ -1,0 +1,106 @@
+/* Gerado com Matugen */
+
+@define-color background #0f1509;
+
+@define-color error #ffb4ab;
+
+@define-color error_container #93000a;
+
+@define-color inverse_on_surface #2b3325;
+
+@define-color inverse_primary #336b00;
+
+@define-color inverse_surface #dde5d1;
+
+@define-color on_background #dde5d1;
+
+@define-color on_error #690005;
+
+@define-color on_error_container #ffdad6;
+
+@define-color on_primary #173800;
+
+@define-color on_primary_container #1e4500;
+
+@define-color on_primary_fixed #0b2000;
+
+@define-color on_primary_fixed_variant #255100;
+
+@define-color on_secondary #173800;
+
+@define-color on_secondary_container #ffffff;
+
+@define-color on_secondary_fixed #0b2000;
+
+@define-color on_secondary_fixed_variant #255100;
+
+@define-color on_surface #dde5d1;
+
+@define-color on_surface_variant #becbaf;
+
+@define-color on_tertiary #00391b;
+
+@define-color on_tertiary_container #004622;
+
+@define-color on_tertiary_fixed #00210d;
+
+@define-color on_tertiary_fixed_variant #005229;
+
+@define-color outline #88957c;
+
+@define-color outline_variant #3f4a35;
+
+@define-color primary #b6ff81;
+
+@define-color primary_container #77e90f;
+
+@define-color primary_fixed #8afe2f;
+
+@define-color primary_fixed_dim #70e000;
+
+@define-color scrim #000000;
+
+@define-color secondary #95d865;
+
+@define-color secondary_container #367100;
+
+@define-color secondary_fixed #b0f57e;
+
+@define-color secondary_fixed_dim #95d865;
+
+@define-color shadow #000000;
+
+@define-color source_color #77e90f;
+
+@define-color surface #0f1509;
+
+@define-color surface_bright #343c2d;
+
+@define-color surface_container #1b2215;
+
+@define-color surface_container_high #252c1f;
+
+@define-color surface_container_highest #303729;
+
+@define-color surface_container_low #171e11;
+
+@define-color surface_container_lowest #091005;
+
+@define-color surface_dim #0f1509;
+
+@define-color surface_tint #70e000;
+
+@define-color surface_variant #3f4a35;
+
+@define-color tertiary #a4ffbb;
+
+@define-color tertiary_container #00ed82;
+
+@define-color tertiary_fixed #5eff9c;
+
+@define-color tertiary_fixed_dim #00e47d;
+
+
+/* Sobrescrita para background con transparencia */
+@define-color background-alt rgba(15, 21, 9, 0.8);
+@define-color background-main rgba(27, 34, 21, 0.9);

@@ -1,0 +1,26 @@
+# ─── Reglas de Ventanas ───
+for_window [title=".*"] border pixel 4
+for_window [window_role="GtkFileChooserDialog"] floating enable, resize set 860 600, move position center
+for_window [app_id="firefox" title="^Save As$"] floating enable, resize set 860 600, move position center
+for_window [app_id="firefox" title="^Abra el archivo$"] floating enable, resize set 860 600, move position center
+for_window [app_id="firefox" title="^Guardar como$"] floating enable, resize set 860 600, move position center
+for_window [title="nmtui"] floating enable, resize set 600 400
+for_window [app_id="eog"] floating enable, resize set 860 600
+for_window [app_id="Spotify"] floating enable, resize set 1600 1400
+for_window [app_id="emojify"] floating enable, resize set 450 600
+for_window [app_id="xyz.riothedev.emojify"] floating enable, resize set 450 600
+
+# Diálogos y progreso de Thunar
+for_window [app_id="(?i)thunar" window_role="dialog"] floating enable
+for_window [app_id="(?i)thunar" window_type="dialog"] floating enable
+for_window [class="(?i)thunar" instance="(?i)file_progress"] floating enable
+for_window [app_id="(?i)thunar" instance="(?i)file_progress"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)progreso"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)operación"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)operaciones"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)confirmar"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)propiedades"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)renombrar"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)crear"] floating enable
+for_window [app_id="(?i)thunar" title="(?i)atención"] floating enable
+

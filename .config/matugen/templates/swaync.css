@@ -1,0 +1,8 @@
+/* Gerado com Matugen */
+<* for name, value in colors *>
+@define-color {{name}} {{value.dark.hex}};
+<* endfor *>
+
+/* Sobrescrita para background con transparencia */
+@define-color background-alt rgba({{colors.surface.dark.red}}, {{colors.surface.dark.green}}, {{colors.surface.dark.blue}}, 0.8);
+@define-color background-main rgba({{colors.surface_container.dark.red}}, {{colors.surface_container.dark.green}}, {{colors.surface_container.dark.blue}}, 0.9);

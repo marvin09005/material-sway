@@ -1,0 +1,28 @@
+/*
+* Waybar Colors
+* Generated with Matugen
+*/
+
+@define-color bar_bg transparent;
+@define-color pill_bg rgba({{colors.surface_container_high.dark.red}}, {{colors.surface_container_high.dark.green}}, {{colors.surface_container_high.dark.blue}}, 0.7);
+@define-color pill_border {{colors.primary.default.hex}};
+
+@define-color text_bright {{colors.on_surface.dark.hex}};
+@define-color text_muted {{colors.on_surface_variant.dark.hex}};
+
+@define-color accent_muted {{colors.secondary_container.dark.hex}};
+@define-color accent_bright rgba({{colors.primary_container.dark.red}}, {{colors.primary_container.dark.green}}, {{colors.primary_container.dark.blue}}, 0.6);
+@define-color on_accent_bright {{colors.on_primary_container.dark.hex}};
+
+@define-color primary {{colors.primary.dark.hex}};
+@define-color on_primary {{colors.on_primary.dark.hex}};
+@define-color error {{colors.error.dark.hex}};
+@define-color on_error {{colors.on_error.dark.hex}};
+
+@define-color surface_container {{colors.surface_container.dark.hex}};
+@define-color on_surface {{colors.on_surface.dark.hex}};
+
+/* Generales */
+<* for name, value in colors *>
+@define-color {{name}} {{value.default.hex}};
+<* endfor *>

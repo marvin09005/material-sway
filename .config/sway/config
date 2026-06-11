@@ -1,0 +1,25 @@
+# ─── Configuración Principal de Sway ───
+set $mod Mod4
+
+# Variables de Entorno
+exec dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP=sway
+exec systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP
+set $gnome-schema org.gnome.desktop.interface
+exec_always gsettings set $gnome-schema gtk-theme "adw-gtk3"
+exec_always gsettings set $gnome-schema color-scheme "prefer-dark"
+exec_always gsettings set $gnome-schema icon-theme "Papirus-Dark"
+
+
+# Forzar portal de archivos
+exec hash dbus-update-activation-environment 2>/dev/null && \
+     dbus-update-activation-environment --systemd GTK_USE_PORTAL=1 GTK_THEME=adw-gtk3:dark
+
+
+# Incluir configuraciones modulares
+include ~/.config/sway/autostart
+include ~/.config/sway/input
+include ~/.config/sway/appearance
+include ~/.config/sway/keybindings
+include ~/.config/sway/media-keys
+include ~/.config/sway/workspaces
+include ~/.config/sway/window-rules

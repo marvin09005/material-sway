@@ -1,0 +1,10 @@
+# ─── Programas de Inicio ───
+exec waybar -c ~/.config/waybar/config-sway.jsonc
+exec swaync
+exec swayosd-server
+exec awww-daemon
+exec wl-paste --type text --watch cliphist store -max-items 50
+exec hypridle
+exec ~/.config/sway/scripts/chime.sh
+exec ~/.config/sway/scripts/usb-sound.sh
+exec autotiling
